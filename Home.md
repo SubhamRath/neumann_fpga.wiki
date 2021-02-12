@@ -22,4 +22,4 @@ Welcome to the neumann_fpga wiki!
 
 
 * * *
-[Xilinx Vivado Webpack download website] https://www.xilinx.com/products/design-tools/vivado/vivado-webpack.html
+[Xilinx Vivado Webpack download website]: https://www.xilinx.com/products/design-tools/vivado/vivado-webpack.html
